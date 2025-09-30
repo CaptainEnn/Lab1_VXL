@@ -1,0 +1,6 @@
+2025-10-01 02:48:00,603 [INFO] Activator:177 - 
+
+
+2025-10-01 02:48:00,605 [INFO] Activator:178 - !SESSION log4j initialized
+2025-10-01 02:49:56,086 [ERROR] ApiDbMcu:1508 - Can't use Application install path:
+2025-10-01 02:49:58,800 [WARN] RulesReader:59 - Compatibility file://mcu/compatibility.xml not found
